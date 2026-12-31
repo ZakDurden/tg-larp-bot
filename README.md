@@ -2,7 +2,7 @@
 
 # Larp Bot
 
-A single-file Telegram game bot for group chats featuring an economy (`Lp`), mini-games, PvP, and passive income. Built with Python (`aiogram 3` + `SQLite`).
+A Telegram game bot for group chats featuring an economy (`Lp`), mini-games, PvP, and passive income. Built with Python (`aiogram 3` + `SQLite`).
 
 ## Commands
 
